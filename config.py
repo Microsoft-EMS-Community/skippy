@@ -59,6 +59,7 @@ FEED_CHANNELS = {
     "ms-blogs": 1010929103978897448,
     "ms-status": 1105424571798126652,
     "cve": 1312419690802450453,
+    "docs-tracker": 1414544816985084014,
 }
 FEED_POLL_MINUTES = 5                         # How often every feed is checked
 FEED_ALERT_CHANNEL_ID = RSS_AUDIT_CHANNEL_ID  # Where failing feeds are reported
